@@ -1,5 +1,7 @@
 # AX교육대전환 선언 발표 화면
 
+### [▶ 바로 열기](https://zzombie04.github.io/ax-declaration-2027/)
+
 준비 막대가 다 차면 화면을 클릭합니다. 전체 화면으로 시작합니다(Edge 또는 Chrome, 컴퓨터 권장).
 
 | 키 | 기능 |
